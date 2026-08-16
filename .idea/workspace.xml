@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="4ac8695c-5efd-4986-922f-f0b4fb73c8ea" name="Default Changelist" comment="" />
+    <list default="true" id="09317ed5-9c8d-43c4-9b53-f434003129c9" name="Default" comment="Style Update">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,40 +21,121 @@
       </list>
     </option>
   </component>
-  <component name="ProjectId" id="1VGCo8QlWeKSExpD9DCz6vte8GZ" />
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>media</find>
+      <find>success-alert</find>
+      <find>data</find>
+      <find>date</find>
+      <find>firebase</find>
+      <find>Va</find>
+      <find>txt</find>
+      <find>table td</find>
+      <find>foote</find>
+      <find>border</find>
+      <find>font-wei</find>
+      <find>footer</find>
+      <find>font</find>
+      <find>pasi</find>
+      <find>font-size</find>
+      <find>d</find>
+      <find>dd</find>
+      <find>kelinta_savaite</find>
+    </findStrings>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "eif-courses"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/eif-courses/pakeitimai.github.io.git",
+    "accountId": "116dccc3-c6ff-4109-ac18-c84939d6c426"
+  }
+}]]></component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/manifest.json" />
+        <option value="$PROJECT_DIR$/bootstrap.min.css" />
+        <option value="$PROJECT_DIR$/pwabuilder-sw-register.js" />
+        <option value="$PROJECT_DIR$/pwabuilder-sw.js" />
+        <option value="$PROJECT_DIR$/index.html" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectFrameBounds" extendedState="6">
+    <option name="x" value="-8" />
+    <option name="y" value="-8" />
+    <option name="width" value="974" />
+    <option name="height" value="1047" />
+  </component>
+  <component name="ProjectId" id="2xvTXiEdsUomYt29plbZm4e2NS3" />
+  <component name="ProjectView">
+    <navigator proportions="" version="1">
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="pakeitimai.github.io" type="b2602c69:ProjectViewProjectNode" />
+              <item name="pakeitimai.github.io" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
-    <option name="showExcludedFiles" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
-    <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="node.js.detected.package.eslint" value="true" />
-    <property name="node.js.detected.package.tslint" value="true" />
-    <property name="node.js.path.for.package.eslint" value="project" />
-    <property name="node.js.path.for.package.tslint" value="project" />
-    <property name="node.js.selected.package.eslint" value="(autodetect)" />
-    <property name="node.js.selected.package.tslint" value="(autodetect)" />
-    <property name="nodejs_package_manager_path" value="npm" />
-  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Marius\Desktop\beta" />
     </key>
   </component>
-  <component name="ServiceViewManager">
-    <option name="viewStates">
+  <component name="RunManager">
+    <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/pakeitimai.github.io/index.html">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
       <list>
-        <serviceView>
-          <treeState>
-            <expand />
-            <select />
-          </treeState>
-        </serviceView>
+        <item itemvalue="JavaScript Debug.index.html" />
       </list>
-    </option>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-WS-251.25410.117" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SvnConfiguration">
     <configuration />
@@ -58,16 +146,72 @@
       <created>1576870216564</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1576870216564</updated>
-      <workItem from="1576870217856" duration="6014000" />
-      <workItem from="1576877392146" duration="2059000" />
-      <workItem from="1576920870357" duration="4635000" />
-      <workItem from="1576926825866" duration="19442000" />
+      <updated>1530518368483</updated>
+      <workItem from="1530518370008" duration="3942000" />
+      <workItem from="1530529209037" duration="22000" />
+      <workItem from="1534430867727" duration="1223000" />
+      <workItem from="1534435831569" duration="140000" />
+      <workItem from="1534435984137" duration="14000" />
+      <workItem from="1536598236953" duration="8951000" />
+      <workItem from="1536607457961" duration="1582000" />
+      <workItem from="1536639864867" duration="1219000" />
+      <workItem from="1536655331788" duration="185000" />
+      <workItem from="1536687029648" duration="777000" />
+      <workItem from="1536689132866" duration="7000" />
+      <workItem from="1536693532385" duration="64000" />
+      <workItem from="1536694144510" duration="2861000" />
+      <workItem from="1536740156390" duration="139000" />
+      <workItem from="1536763901962" duration="5746000" />
+      <workItem from="1554278225063" duration="6041000" />
+      <workItem from="1554323009762" duration="743000" />
+      <workItem from="1748817589905" duration="1246000" />
+    </task>
+    <task id="LOCAL-00001" summary="saerw">
+      <created>1534431122568</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1534431122568</updated>
+    </task>
+    <task id="LOCAL-00002" summary="saerw">
+      <created>1534431284653</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1534431284653</updated>
+    </task>
+    <task id="LOCAL-00003" summary="saerw">
+      <created>1534435943411</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1534435943411</updated>
+    </task>
+    <task id="LOCAL-00004" summary="saerw">
+      <created>1536600532377</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1536600532377</updated>
+    </task>
+    <task id="LOCAL-00005" summary="saerw">
+      <created>1536603079662</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1536603079662</updated>
+    </task>
+    <task id="LOCAL-00006" summary="saerw">
+      <created>1536605846059</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1536605846059</updated>
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="1" />
+    <option name="version" value="3" />
   </component>
   <component name="WindowStateProjectService">
     <state x="740" y="279" key="FileChooserDialogImpl" timestamp="1576877520581">
